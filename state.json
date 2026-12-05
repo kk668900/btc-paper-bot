@@ -7,15 +7,15 @@
   "realized_pnl": -280.5856514901882,
   "day": "2026-12-05",
   "daily_start_balance": 766.6804717027702,
-  "last_candle": 1796477700,
+  "last_candle": 1796506200,
   "last_action": "已触发当日亏损保护，停止新开仓",
-  "last_price": 41596.39,
-  "signal": "SHORT",
+  "last_price": 43540.59,
+  "signal": "LONG",
   "signal_details": {
-    "rsi": 44.66,
-    "ema_fast": 41648.77,
-    "ema_slow": 42058.58
+    "rsi": 59.35,
+    "ema_fast": 43412.63,
+    "ema_slow": 43320.33
   },
   "daily_loss_fraction": 0.06165035492293523,
-  "updated_at": "2026-12-05T13:39:14.881151+00:00"
+  "updated_at": "2026-12-05T21:32:26.087085+00:00"
 }
