@@ -5,17 +5,17 @@
   "trades": 278,
   "wins": 81,
   "realized_pnl": -286.4620154281933,
-  "day": "2026-12-08",
-  "daily_start_balance": 703.9981379208568,
-  "last_candle": 1796763000,
-  "last_action": "观望；信号=HOLD，价格=$47504.33",
-  "last_price": 47504.33,
+  "day": "2026-12-09",
+  "daily_start_balance": 713.5379845718059,
+  "last_candle": 1796793900,
+  "last_action": "观望；信号=HOLD，价格=$47598.72",
+  "last_price": 47598.72,
   "signal": "HOLD",
   "signal_details": {
-    "rsi": 43.38,
-    "ema_fast": 47607.43,
-    "ema_slow": 47605.49
+    "rsi": 72.38,
+    "ema_fast": 47498.3,
+    "ema_slow": 47402.79
   },
-  "daily_loss_fraction": -0.013550954380537696,
-  "updated_at": "2026-12-08T20:55:34.433182+00:00"
+  "daily_loss_fraction": 0.0,
+  "updated_at": "2026-12-09T05:30:49.930613+00:00"
 }
