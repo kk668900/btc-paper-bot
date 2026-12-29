@@ -1,28 +1,28 @@
 {
-  "balance": 837.7947362990228,
-  "equity": 837.7947362990228,
+  "balance": 829.0144846034182,
+  "equity": 829.0144846034182,
   "position": {
-    "side": "LONG",
-    "entry": 49037.42,
-    "size_btc": 0.017084804549240617,
-    "margin": 83.77947362990228,
-    "opened_at": "2026-12-29T01:20:13.375693+00:00",
+    "side": "SHORT",
+    "entry": 48582.07,
+    "size_btc": 0.017064206704313304,
+    "margin": 82.90144846034183,
+    "opened_at": "2026-12-29T08:36:47.214466+00:00",
     "ticks_held": 0
   },
-  "trades": 304,
+  "trades": 305,
   "wins": 97,
-  "realized_pnl": -162.20526370097653,
+  "realized_pnl": -170.98551539658115,
   "day": "2026-12-29",
   "daily_start_balance": 828.0490143043747,
-  "last_candle": 1798507200,
-  "last_action": "模拟开仓 LONG，价格 $49037.42",
-  "last_price": 49037.42,
-  "signal": "LONG",
+  "last_candle": 1798533300,
+  "last_action": "模拟开仓 SHORT，价格 $48582.07",
+  "last_price": 48582.07,
+  "signal": "SHORT",
   "signal_details": {
-    "rsi": 54.83,
-    "ema_fast": 48975.9,
-    "ema_slow": 48932.6
+    "rsi": 38.53,
+    "ema_fast": 48553.1,
+    "ema_slow": 48629.74
   },
-  "daily_loss_fraction": -0.011769498938218338,
-  "updated_at": "2026-12-29T01:20:13.375749+00:00"
+  "daily_loss_fraction": -0.0011659579111443076,
+  "updated_at": "2026-12-29T08:36:47.214555+00:00"
 }
